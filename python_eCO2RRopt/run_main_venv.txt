@@ -1,0 +1,536 @@
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+/Users/isoching/Documents/GitHub/eCO2RRopt/python_eCO2RRopt/.venv/lib/python3.9/site-packages/sklearn/gaussian_process/kernels.py:442: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+Iteration No: 1 started. Evaluating function at provided point.
+Iteration No: 1 ended. Evaluation done at provided point.
+Time taken: 0.0060
+Function value obtained: 1.4153
+Current minimum: -5.1111
+Iteration No: 2 started. Evaluating function at provided point.
+Iteration No: 2 ended. Evaluation done at provided point.
+Time taken: 0.0015
+Function value obtained: 2.5634
+Current minimum: -5.1111
+Iteration No: 3 started. Evaluating function at provided point.
+Iteration No: 3 ended. Evaluation done at provided point.
+Time taken: 0.0008
+Function value obtained: 2.2117
+Current minimum: -5.1111
+Iteration No: 4 started. Evaluating function at provided point.
+Iteration No: 4 ended. Evaluation done at provided point.
+Time taken: 0.0008
+Function value obtained: 2.7122
+Current minimum: -5.1111
+Iteration No: 5 started. Evaluating function at provided point.
+Iteration No: 5 ended. Evaluation done at provided point.
+Time taken: 0.0009
+Function value obtained: 1.8207
+Current minimum: -5.1111
+Iteration No: 6 started. Evaluating function at provided point.
+Iteration No: 6 ended. Evaluation done at provided point.
+Time taken: 0.0010
+Function value obtained: -1.6151
+Current minimum: -5.1111
+Iteration No: 7 started. Evaluating function at provided point.
+Iteration No: 7 ended. Evaluation done at provided point.
+Time taken: 0.0008
+Function value obtained: -2.1736
+Current minimum: -5.1111
+Iteration No: 8 started. Evaluating function at provided point.
+Iteration No: 8 ended. Evaluation done at provided point.
+Time taken: 0.0008
+Function value obtained: 0.5209
+Current minimum: -5.1111
+Iteration No: 9 started. Evaluating function at provided point.
+Iteration No: 9 ended. Evaluation done at provided point.
+Time taken: 0.0007
+Function value obtained: -0.3339
+Current minimum: -5.1111
+Iteration No: 10 started. Evaluating function at provided point.
+Iteration No: 10 ended. Evaluation done at provided point.
+Time taken: 0.0007
+Function value obtained: 2.0529
+Current minimum: -5.1111
+Iteration No: 11 started. Evaluating function at provided point.
+Iteration No: 11 ended. Evaluation done at provided point.
+Time taken: 0.0007
+Function value obtained: 2.5464
+Current minimum: -5.1111
+Iteration No: 12 started. Evaluating function at provided point.
+Iteration No: 12 ended. Evaluation done at provided point.
+Time taken: 0.0007
+Function value obtained: 0.1233
+Current minimum: -5.1111
+Iteration No: 13 started. Evaluating function at provided point.
+Iteration No: 13 ended. Evaluation done at provided point.
+Time taken: 0.0004
+Function value obtained: 1.8132
+Current minimum: -5.1111
+Iteration No: 14 started. Evaluating function at provided point.
+Iteration No: 14 ended. Evaluation done at provided point.
+Time taken: 0.0004
+Function value obtained: 1.3853
+Current minimum: -5.1111
+Iteration No: 15 started. Evaluating function at provided point.
+Iteration No: 15 ended. Evaluation done at provided point.
+Time taken: 0.0004
+Function value obtained: 1.9467
+Current minimum: -5.1111
+Iteration No: 16 started. Evaluating function at provided point.
+Iteration No: 16 ended. Evaluation done at provided point.
+Time taken: 0.0003
+Function value obtained: -2.4982
+Current minimum: -5.1111
+Iteration No: 17 started. Evaluating function at provided point.
+Iteration No: 17 ended. Evaluation done at provided point.
+Time taken: 0.0003
+Function value obtained: 3.3426
+Current minimum: -5.1111
+Iteration No: 18 started. Evaluating function at provided point.
+Iteration No: 18 ended. Evaluation done at provided point.
+Time taken: 0.0003
+Function value obtained: -0.9484
+Current minimum: -5.1111
+Iteration No: 19 started. Evaluating function at provided point.
+Iteration No: 19 ended. Evaluation done at provided point.
+Time taken: 0.0007
+Function value obtained: 0.1770
+Current minimum: -5.1111
+Iteration No: 20 started. Evaluating function at provided point.
+Iteration No: 20 ended. Evaluation done at provided point.
+Time taken: 0.0008
+Function value obtained: 2.3277
+Current minimum: -5.1111
+Iteration No: 21 started. Evaluating function at random point.
+Iteration No: 21 ended. Evaluation done at random point.
+Time taken: 0.3284
+Function value obtained: -3.5386
+Current minimum: -5.1111
+Iteration No: 22 started. Evaluating function at random point.
+Iteration No: 22 ended. Evaluation done at random point.
+Time taken: 0.3159
+Function value obtained: -5.2561
+Current minimum: -5.2561
+Iteration No: 23 started. Evaluating function at random point.
+Iteration No: 23 ended. Evaluation done at random point.
+Time taken: 0.4317
+Function value obtained: -5.2919
+Current minimum: -5.2919
+Iteration No: 24 started. Evaluating function at random point.
+Iteration No: 24 ended. Evaluation done at random point.
+Time taken: 0.3441
+Function value obtained: -5.2814
+Current minimum: -5.2919
+Iteration No: 25 started. Evaluating function at random point.
+Iteration No: 25 ended. Evaluation done at random point.
+Time taken: 0.2785
+Function value obtained: -5.4970
+Current minimum: -5.4970
+Iteration No: 26 started. Evaluating function at random point.
+Iteration No: 26 ended. Evaluation done at random point.
+Time taken: 0.3762
+Function value obtained: -5.4514
+Current minimum: -5.4970
+Iteration No: 27 started. Evaluating function at random point.
+Iteration No: 27 ended. Evaluation done at random point.
+Time taken: 0.2970
+Function value obtained: -5.5077
+Current minimum: -5.5077
+Iteration No: 28 started. Evaluating function at random point.
+Iteration No: 28 ended. Evaluation done at random point.
+Time taken: 0.3176
+Function value obtained: -5.9358
+Current minimum: -5.9358
+Iteration No: 29 started. Evaluating function at random point.
+Iteration No: 29 ended. Evaluation done at random point.
+Time taken: 0.2836
+Function value obtained: -6.1502
+Current minimum: -6.1502
+Iteration No: 30 started. Evaluating function at random point.
+Iteration No: 30 ended. Evaluation done at random point.
+Time taken: 0.2973
+Function value obtained: -5.3325
+Current minimum: -6.1502
+Iteration No: 31 started. Evaluating function at random point.
+Iteration No: 31 ended. Evaluation done at random point.
+Time taken: 0.3685
+Function value obtained: -5.4555
+Current minimum: -6.1502
+Iteration No: 32 started. Evaluating function at random point.
+Iteration No: 32 ended. Evaluation done at random point.
+Time taken: 0.3357
+Function value obtained: -5.5244
+Current minimum: -6.1502
+Iteration No: 33 started. Evaluating function at random point.
+Iteration No: 33 ended. Evaluation done at random point.
+Time taken: 0.4129
+Function value obtained: -6.3178
+Current minimum: -6.3178
+Iteration No: 34 started. Evaluating function at random point.
+Iteration No: 34 ended. Evaluation done at random point.
+Time taken: 0.3527
+Function value obtained: -6.3210
+Current minimum: -6.3210
+Iteration No: 35 started. Evaluating function at random point.
+Iteration No: 35 ended. Evaluation done at random point.
+Time taken: 0.3533
+Function value obtained: -6.3204
+Current minimum: -6.3210
+Iteration No: 36 started. Evaluating function at random point.
+Iteration No: 36 ended. Evaluation done at random point.
+Time taken: 0.3997
+Function value obtained: -6.3199
+Current minimum: -6.3210
+Iteration No: 37 started. Evaluating function at random point.
+Iteration No: 37 ended. Evaluation done at random point.
+Time taken: 0.4298
+Function value obtained: -6.3219
+Current minimum: -6.3219
+Iteration No: 38 started. Evaluating function at random point.
+Iteration No: 38 ended. Evaluation done at random point.
+Time taken: 0.4326
+Function value obtained: -6.3143
+Current minimum: -6.3219
+Iteration No: 39 started. Evaluating function at random point.
+Iteration No: 39 ended. Evaluation done at random point.
+Time taken: 0.4315
+Function value obtained: -6.3228
+Current minimum: -6.3228
+Iteration No: 40 started. Evaluating function at random point.
+Iteration No: 40 ended. Evaluation done at random point.
+Time taken: 0.4654
+Function value obtained: -6.3228
+Current minimum: -6.3228
+Iteration No: 41 started. Searching for the next optimal point.
+Iteration No: 41 ended. Search finished for the next optimal point.
+Time taken: 0.4569
+Function value obtained: -6.3228
+Current minimum: -6.3228
+Iteration No: 42 started. Searching for the next optimal point.
+Iteration No: 42 ended. Search finished for the next optimal point.
+Time taken: 0.4768
+Function value obtained: -6.3227
+Current minimum: -6.3228
+Iteration No: 43 started. Searching for the next optimal point.
+Iteration No: 43 ended. Search finished for the next optimal point.
+Time taken: 0.4928
+Function value obtained: -6.3177
+Current minimum: -6.3228
+Iteration No: 44 started. Searching for the next optimal point.
+Iteration No: 44 ended. Search finished for the next optimal point.
+Time taken: 0.5452
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 45 started. Searching for the next optimal point.
+Iteration No: 45 ended. Search finished for the next optimal point.
+Time taken: 0.5469
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 46 started. Searching for the next optimal point.
+Iteration No: 46 ended. Search finished for the next optimal point.
+Time taken: 0.6642
+Function value obtained: -6.3228
+Current minimum: -6.3229
+Iteration No: 47 started. Searching for the next optimal point.
+Iteration No: 47 ended. Search finished for the next optimal point.
+Time taken: 0.6173
+Function value obtained: -6.3183
+Current minimum: -6.3229
+Iteration No: 48 started. Searching for the next optimal point.
+Iteration No: 48 ended. Search finished for the next optimal point.
+Time taken: 0.4741
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 49 started. Searching for the next optimal point.
+Iteration No: 49 ended. Search finished for the next optimal point.
+Time taken: 0.5064
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 50 started. Searching for the next optimal point.
+Iteration No: 50 ended. Search finished for the next optimal point.
+Time taken: 0.4633
+Function value obtained: -6.3192
+Current minimum: -6.3229
+Iteration No: 51 started. Searching for the next optimal point.
+Iteration No: 51 ended. Search finished for the next optimal point.
+Time taken: 0.5164
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 52 started. Searching for the next optimal point.
+Iteration No: 52 ended. Search finished for the next optimal point.
+Time taken: 0.5128
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 53 started. Searching for the next optimal point.
+Iteration No: 53 ended. Search finished for the next optimal point.
+Time taken: 0.7249
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 54 started. Searching for the next optimal point.
+Iteration No: 54 ended. Search finished for the next optimal point.
+Time taken: 0.7220
+Function value obtained: -6.3196
+Current minimum: -6.3229
+Iteration No: 55 started. Searching for the next optimal point.
+Iteration No: 55 ended. Search finished for the next optimal point.
+Time taken: 0.6143
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 56 started. Searching for the next optimal point.
+Iteration No: 56 ended. Search finished for the next optimal point.
+Time taken: 0.7325
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 57 started. Searching for the next optimal point.
+Iteration No: 57 ended. Search finished for the next optimal point.
+Time taken: 0.9138
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 58 started. Searching for the next optimal point.
+Iteration No: 58 ended. Search finished for the next optimal point.
+Time taken: 0.7823
+Function value obtained: -6.3198
+Current minimum: -6.3229
+Iteration No: 59 started. Searching for the next optimal point.
+Iteration No: 59 ended. Search finished for the next optimal point.
+Time taken: 1.1351
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 60 started. Searching for the next optimal point.
+Iteration No: 60 ended. Search finished for the next optimal point.
+Time taken: 1.6758
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 61 started. Searching for the next optimal point.
+Iteration No: 61 ended. Search finished for the next optimal point.
+Time taken: 0.7713
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 62 started. Searching for the next optimal point.
+Iteration No: 62 ended. Search finished for the next optimal point.
+Time taken: 0.8752
+Function value obtained: -6.3201
+Current minimum: -6.3229
+Iteration No: 63 started. Searching for the next optimal point.
+Iteration No: 63 ended. Search finished for the next optimal point.
+Time taken: 0.7134
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 64 started. Searching for the next optimal point.
+Iteration No: 64 ended. Search finished for the next optimal point.
+Time taken: 0.8396
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 65 started. Searching for the next optimal point.
+Iteration No: 65 ended. Search finished for the next optimal point.
+Time taken: 0.7523
+Function value obtained: -6.3204
+Current minimum: -6.3229
+Iteration No: 66 started. Searching for the next optimal point.
+Iteration No: 66 ended. Search finished for the next optimal point.
+Time taken: 0.6947
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 67 started. Searching for the next optimal point.
+Iteration No: 67 ended. Search finished for the next optimal point.
+Time taken: 0.7003
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 68 started. Searching for the next optimal point.
+Iteration No: 68 ended. Search finished for the next optimal point.
+Time taken: 0.6403
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 69 started. Searching for the next optimal point.
+Iteration No: 69 ended. Search finished for the next optimal point.
+Time taken: 0.7007
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 70 started. Searching for the next optimal point.
+Iteration No: 70 ended. Search finished for the next optimal point.
+Time taken: 0.7235
+Function value obtained: -6.3206
+Current minimum: -6.3229
+Iteration No: 71 started. Searching for the next optimal point.
+Iteration No: 71 ended. Search finished for the next optimal point.
+Time taken: 0.6837
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 72 started. Searching for the next optimal point.
+Iteration No: 72 ended. Search finished for the next optimal point.
+Time taken: 0.7155
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 73 started. Searching for the next optimal point.
+Iteration No: 73 ended. Search finished for the next optimal point.
+Time taken: 0.6851
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 74 started. Searching for the next optimal point.
+Iteration No: 74 ended. Search finished for the next optimal point.
+Time taken: 0.8768
+Function value obtained: -6.3208
+Current minimum: -6.3229
+Iteration No: 75 started. Searching for the next optimal point.
+Iteration No: 75 ended. Search finished for the next optimal point.
+Time taken: 0.7114
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 76 started. Searching for the next optimal point.
+Iteration No: 76 ended. Search finished for the next optimal point.
+Time taken: 0.7655
+Function value obtained: -6.3209
+Current minimum: -6.3229
+Iteration No: 77 started. Searching for the next optimal point.
+Iteration No: 77 ended. Search finished for the next optimal point.
+Time taken: 0.8139
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 78 started. Searching for the next optimal point.
+Iteration No: 78 ended. Search finished for the next optimal point.
+Time taken: 0.8251
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 79 started. Searching for the next optimal point.
+Iteration No: 79 ended. Search finished for the next optimal point.
+Time taken: 0.8366
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 80 started. Searching for the next optimal point.
+Iteration No: 80 ended. Search finished for the next optimal point.
+Time taken: 0.8578
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 81 started. Searching for the next optimal point.
+Iteration No: 81 ended. Search finished for the next optimal point.
+Time taken: 0.8965
+Function value obtained: -6.3212
+Current minimum: -6.3229
+Iteration No: 82 started. Searching for the next optimal point.
+Iteration No: 82 ended. Search finished for the next optimal point.
+Time taken: 1.3939
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 83 started. Searching for the next optimal point.
+Iteration No: 83 ended. Search finished for the next optimal point.
+Time taken: 1.1830
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 84 started. Searching for the next optimal point.
+Iteration No: 84 ended. Search finished for the next optimal point.
+Time taken: 1.1133
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 85 started. Searching for the next optimal point.
+Iteration No: 85 ended. Search finished for the next optimal point.
+Time taken: 1.9076
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 86 started. Searching for the next optimal point.
+Iteration No: 86 ended. Search finished for the next optimal point.
+Time taken: 1.4321
+Function value obtained: -6.3212
+Current minimum: -6.3229
+Iteration No: 87 started. Searching for the next optimal point.
+Iteration No: 87 ended. Search finished for the next optimal point.
+Time taken: 0.9928
+Function value obtained: -6.3212
+Current minimum: -6.3229
+Iteration No: 88 started. Searching for the next optimal point.
+Iteration No: 88 ended. Search finished for the next optimal point.
+Time taken: 0.9928
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 89 started. Searching for the next optimal point.
+Iteration No: 89 ended. Search finished for the next optimal point.
+Time taken: 0.9405
+Function value obtained: -6.3228
+Current minimum: -6.3229
+Iteration No: 90 started. Searching for the next optimal point.
+Iteration No: 90 ended. Search finished for the next optimal point.
+Time taken: 1.0131
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 91 started. Searching for the next optimal point.
+Iteration No: 91 ended. Search finished for the next optimal point.
+Time taken: 1.0218
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 92 started. Searching for the next optimal point.
+Iteration No: 92 ended. Search finished for the next optimal point.
+Time taken: 1.0330
+Function value obtained: -6.3215
+Current minimum: -6.3229
+Iteration No: 93 started. Searching for the next optimal point.
+Iteration No: 93 ended. Search finished for the next optimal point.
+Time taken: 0.9851
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 94 started. Searching for the next optimal point.
+Iteration No: 94 ended. Search finished for the next optimal point.
+Time taken: 1.0543
+Function value obtained: -6.3217
+Current minimum: -6.3229
+Iteration No: 95 started. Searching for the next optimal point.
+Iteration No: 95 ended. Search finished for the next optimal point.
+Time taken: 1.3150
+Function value obtained: -6.3228
+Current minimum: -6.3229
+Iteration No: 96 started. Searching for the next optimal point.
+Iteration No: 96 ended. Search finished for the next optimal point.
+Time taken: 1.2091
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 97 started. Searching for the next optimal point.
+Iteration No: 97 ended. Search finished for the next optimal point.
+Time taken: 1.2209
+Function value obtained: -6.3229
+Current minimum: -6.3229
+Iteration No: 98 started. Searching for the next optimal point.
+Iteration No: 98 ended. Search finished for the next optimal point.
+Time taken: 1.2183
+Function value obtained: -6.3221
+Current minimum: -6.3229
+Iteration No: 99 started. Searching for the next optimal point.
+Iteration No: 99 ended. Search finished for the next optimal point.
+Time taken: 1.2956
+Function value obtained: -6.3228
+Current minimum: -6.3229
+Iteration No: 100 started. Searching for the next optimal point.
+Iteration No: 100 ended. Search finished for the next optimal point.
+Time taken: 1.1284
+Function value obtained: -6.3216
+Current minimum: -6.3229
+Iteration No: 101 started. Searching for the next optimal point.
+Iteration No: 101 ended. Search finished for the next optimal point.
+Time taken: 1.2035
+Function value obtained: -6.3228
+Current minimum: -6.3229
+Iteration No: 102 started. Searching for the next optimal point.
+==== Full result at the selected optimum ====
+   H_E      sccm  W_E   Vc    a   Fa         FE       CON  CurrentDensity
+0  6.0  7.139709  0.3 -3.2  1.5  4.5  25.444917  32.35876      375.740754
+==== BO finished. Plot payload saved. ====
