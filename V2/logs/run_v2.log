@@ -1,0 +1,73 @@
+{
+  "version": "V2",
+  "started": "2026-06-11T01:37:09+01:00",
+  "finished": "2026-06-11T01:37:26+01:00",
+  "elapsed_seconds": 16.984322786331177,
+  "dataset": "/Users/isoching/Documents/GitHub/eCO2RRopt/dataset.xlsx",
+  "rows_after_cleaning": 100,
+  "features": [
+    "H_E",
+    "sccm",
+    "W_E",
+    "Vc",
+    "a",
+    "Fa"
+  ],
+  "objectives": [
+    "FE",
+    "|CurrentDensity|"
+  ],
+  "bounds": {
+    "H_E": [
+      3.0,
+      6.0
+    ],
+    "sccm": [
+      6.0,
+      24.0
+    ],
+    "W_E": [
+      0.3,
+      0.6
+    ],
+    "Vc": [
+      -3.2,
+      -2.6
+    ],
+    "a": [
+      0.6,
+      1.5
+    ],
+    "Fa": [
+      0.5,
+      4.5
+    ]
+  },
+  "candidate_count": 65536,
+  "pareto_count": 15,
+  "pareto_representative_count": 12,
+  "svg_figures": [
+    "Q_vs_FE_J.svg",
+    "V_Q_landscape.svg",
+    "V_vs_FE_J.svg",
+    "pareto_FE_J.svg",
+    "parity_FE_J.svg",
+    "parity_test_FE_J.svg",
+    "parity_train_FE_J.svg",
+    "parity_validation_FE_J.svg",
+    "robustness_FE_J.svg",
+    "weight_tradeoff_FE_J.svg"
+  ]
+}
+
+Optimized operating parameters
+       Recommendation  w_FE  w_J_abs        Vc      sccm      H_E      W_E        a       Fa   FE_pred  J_abs_pred   FE_std  J_abs_std  balanced_score Outside_training_range
+             Balanced  0.50     0.50 -3.194990 10.710863 3.064194 0.317050 1.004251 4.214211 31.773802  426.606782 0.338933   3.053690        0.963743                     no
+          FE priority  0.75     0.25 -3.198192 10.889542 3.502978 0.333895 0.646104 3.066617 33.747755  373.330812 0.202721   1.515508        0.932549                     no
+           J priority  0.25     0.75 -3.194990 10.710863 3.064194 0.317050 1.004251 4.214211 31.773802  426.606782 0.338933   3.053690        0.963743                     no
+Conservative balanced  0.50     0.50 -3.194990 10.710863 3.064194 0.317050 1.004251 4.214211 31.773802  426.606782 0.338933   3.053690        0.963743                     no
+
+Metrics
+Objective       R2     RMSE      MAE
+       FE 0.996299 0.472290 0.313680
+    J_abs 0.996291 6.020376 3.578874

@@ -1,0 +1,61 @@
+{
+  "version": "V2",
+  "started": "2026-06-11T01:37:09+01:00",
+  "finished": "2026-06-11T01:37:26+01:00",
+  "elapsed_seconds": 16.984322786331177,
+  "dataset": "/Users/isoching/Documents/GitHub/eCO2RRopt/dataset.xlsx",
+  "rows_after_cleaning": 100,
+  "features": [
+    "H_E",
+    "sccm",
+    "W_E",
+    "Vc",
+    "a",
+    "Fa"
+  ],
+  "objectives": [
+    "FE",
+    "|CurrentDensity|"
+  ],
+  "bounds": {
+    "H_E": [
+      3.0,
+      6.0
+    ],
+    "sccm": [
+      6.0,
+      24.0
+    ],
+    "W_E": [
+      0.3,
+      0.6
+    ],
+    "Vc": [
+      -3.2,
+      -2.6
+    ],
+    "a": [
+      0.6,
+      1.5
+    ],
+    "Fa": [
+      0.5,
+      4.5
+    ]
+  },
+  "candidate_count": 65536,
+  "pareto_count": 15,
+  "pareto_representative_count": 12,
+  "svg_figures": [
+    "Q_vs_FE_J.svg",
+    "V_Q_landscape.svg",
+    "V_vs_FE_J.svg",
+    "pareto_FE_J.svg",
+    "parity_FE_J.svg",
+    "parity_test_FE_J.svg",
+    "parity_train_FE_J.svg",
+    "parity_validation_FE_J.svg",
+    "robustness_FE_J.svg",
+    "weight_tradeoff_FE_J.svg"
+  ]
+}
